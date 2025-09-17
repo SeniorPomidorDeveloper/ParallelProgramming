@@ -1,0 +1,7 @@
+tables
+list
+images
+build
+.vscode
+.venv
+uv.lock

@@ -1,0 +1,9 @@
+list
+build
+.vscode
+.venv
+uv.lock
+*.bkp
+images
+tables
+array_characteristics_experiments

@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 THREADS_NUMS = 40
 SEED = 11
 MIN_S, REAL_S = 0.01, 0.2
-ARRAY_SIZE = 10 ** 7
+ARRAY_SIZE = 10 ** 7 + 2 * (10 ** 6) 
 ARRAY_BORDER = 10 ** 6
 
 np.random.seed(SEED)
